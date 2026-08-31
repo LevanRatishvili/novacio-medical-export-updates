@@ -1,20 +1,18 @@
 {
-  "latest_version": "0.5.42",
-  "release_date": "2026-07-27",
+  "latest_version": "0.5.43",
+  "release_date": "2026-08-31",
   "min_supported_windows": "10",
-  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.42/NovacioMedicalExportSetup.exe",
-  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.42/MedicalPatientExport_Portable.zip",
-  "sha256": "5644bcfe07c3b168cbde74334f647cc00ad5925a54dbb5b0a06e58656e0b6576",
-  "installer_sha256": "5644bcfe07c3b168cbde74334f647cc00ad5925a54dbb5b0a06e58656e0b6576",
-  "installer_size": 310729035,
-  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.42/NovacioMedicalExportSetup.exe",
-  "fallback_installer_sha256": "5644bcfe07c3b168cbde74334f647cc00ad5925a54dbb5b0a06e58656e0b6576",
+  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.43/NovacioMedicalExportSetup.exe",
+  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.43/MedicalPatientExport_Portable.zip",
+  "sha256": "00d0c2e42208aa25c71cc9be6f007c7a8f4cb2f6e3e9619c6e98564cd0c8817d",
+  "installer_sha256": "00d0c2e42208aa25c71cc9be6f007c7a8f4cb2f6e3e9619c6e98564cd0c8817d",
+  "installer_size": 327385590,
+  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.43/NovacioMedicalExportSetup.exe",
+  "fallback_installer_sha256": "00d0c2e42208aa25c71cc9be6f007c7a8f4cb2f6e3e9619c6e98564cd0c8817d",
   "required": false,
   "notes": [
-    "Form 100-ის სამი ღილაკის ვერტიკალური და სრულად წაკითხვადი განლაგება",
-    "მერიისა და ვეტერანების Form 100-ის ფანჯრების გაუმჯობესებული მუქი თემა",
-    "კალკულაციის ბლოკის გაფართოებული და პირადი ნომრის სრულად წაკითხვადი განლაგება",
-    "ვეტერანების სააგენტოს სრული დასახელების ჩვენება"
+    "ჰელიკობაქტერის დადასტურებული ფასის განახლება: 103 ლარი",
+    "ვეტერანების Form 100-ის ბეჭდვის/გვერდებად დაყოფის გამოსწორება"
   ],
-  "portable_sha256": "fff43e045ad98aa23564abe3a5d155858912654c8e1d24079377e8b90648edf6"
+  "portable_sha256": "2476f1eb23f67228fda5d658e43cfdd375f2a3104bd9739501ed47c8eaf2262b"
 }
