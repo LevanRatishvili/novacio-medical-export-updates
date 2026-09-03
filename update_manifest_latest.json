@@ -1,20 +1,19 @@
 {
-  "latest_version": "0.5.45",
+  "latest_version": "0.5.46",
   "release_date": "2026-09-03",
   "min_supported_windows": "10",
-  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.45/NovacioMedicalExportSetup.exe",
-  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.45/MedicalPatientExport_Portable.zip",
-  "sha256": "38759a11de521e9e03e06d6ccfc18c0729eb9f75aca21e33c3699f85135e85b0",
-  "installer_sha256": "38759a11de521e9e03e06d6ccfc18c0729eb9f75aca21e33c3699f85135e85b0",
-  "installer_size": 313974660,
-  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.45/NovacioMedicalExportSetup.exe",
-  "fallback_installer_sha256": "38759a11de521e9e03e06d6ccfc18c0729eb9f75aca21e33c3699f85135e85b0",
+  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.46/NovacioMedicalExportSetup.exe",
+  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.46/MedicalPatientExport_Portable.zip",
+  "sha256": "2559217034dd5c3778227de147ee2eb3332a6ba97309078822935c0627a1fa43",
+  "installer_sha256": "2559217034dd5c3778227de147ee2eb3332a6ba97309078822935c0627a1fa43",
+  "installer_size": 314893744,
+  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.46/NovacioMedicalExportSetup.exe",
+  "fallback_installer_sha256": "2559217034dd5c3778227de147ee2eb3332a6ba97309078822935c0627a1fa43",
   "required": false,
   "notes": [
-    "ახალი „შარდის ანალიზი“ მოდული",
-    "პაციენტის მონაცემების ავტომატური შევსება",
-    "შარდის ბლანკის/PDF-ის უსაფრთხო შექმნა",
-    "პაციენტისა და შედეგის უსაფრთხო მიბმა"
+    "შარდის ანალიზის მონაცემების შეყვანის გამარტივება",
+    "შარდის ანალიზის Excel/PDF ვიზუალური და ბეჭდვის გაუმჯობესება",
+    "„ანალიზის შემსრულებელი“ ველის დამატება"
   ],
-  "portable_sha256": "46cefa58f59cc24b07954e472eae9b7ad4d25d4e7ab00016a972eee1a7335560"
+  "portable_sha256": "9e18207e435d60db2a0551ae87d5f3a12c084d26863b495248661df402451cd6"
 }
