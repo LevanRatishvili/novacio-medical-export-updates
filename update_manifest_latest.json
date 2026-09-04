@@ -1,21 +1,22 @@
 {
-  "latest_version": "0.5.49",
+  "latest_version": "0.5.50",
   "release_date": "2026-09-04",
   "min_supported_windows": "10",
-  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.49/NovacioMedicalExportSetup.exe",
-  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.49/MedicalPatientExport_Portable.zip",
-  "sha256": "a7cb316b34cc405e23e91ec630f951da39cc92247c86de3fd96e3a99508c04ac",
-  "installer_sha256": "a7cb316b34cc405e23e91ec630f951da39cc92247c86de3fd96e3a99508c04ac",
-  "installer_size": 337289077,
-  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.49/NovacioMedicalExportSetup.exe",
-  "fallback_installer_sha256": "a7cb316b34cc405e23e91ec630f951da39cc92247c86de3fd96e3a99508c04ac",
+  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.50/NovacioMedicalExportSetup.exe",
+  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.50/MedicalPatientExport_Portable.zip",
+  "sha256": "1fd5992f0b57bb722abdd18f3fa16817f9e8465d4d76265ce998ebe44f37a1c2",
+  "installer_sha256": "1fd5992f0b57bb722abdd18f3fa16817f9e8465d4d76265ce998ebe44f37a1c2",
+  "installer_size": 337223333,
+  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.50/NovacioMedicalExportSetup.exe",
+  "fallback_installer_sha256": "1fd5992f0b57bb722abdd18f3fa16817f9e8465d4d76265ce998ebe44f37a1c2",
   "required": false,
   "notes": [
-    "შარდის ანალიზის შედეგების Gmail API/OAuth-ით უსაფრთხო გაგზავნის ინფრასტრუქტურა დაემატა.",
-    "პაციენტი, Analysis ID, PDF და მიმღები უსაფრთხოდ არის ერთმანეთთან მიბმული.",
-    "დაემატა Google Desktop OAuth კონფიგურაციის დამატება და Gmail ანგარიშის დაკავშირების ფანჯარა.",
-    "დაემატა მომზადებული შედეგების რიგი, ხელახალი გაგზავნისა და აუდიტის მხარდაჭერა და სატესტო წერილის workflow.",
-    "Gmail-ით გაგზავნა მიუწვდომელია, სანამ კლინიკა არ დაამატებს Google Desktop OAuth კონფიგურაციას და არ დააკავშირებს Gmail ანგარიშს; რეალური Gmail მიწოდება ჯერ არ არის დადასტურებული."
+    "TEST UPDATE — Gmail OAuth callback verification",
+    "ასწორებს packaged Windows Gmail Desktop OAuth loopback callback-ს.",
+    "განკუთვნილია კონტროლირებადი რეალური Gmail ტესტირებისთვის.",
+    "ავტომატური ტესტები გავლილია.",
+    "რეალური Gmail OAuth და წერილის რეალური გაგზავნა ჯერ არ არის დადასტურებული.",
+    "აპლიკაციის ყველა სხვა ფუნქცია უცვლელია."
   ],
-  "portable_sha256": "b91a04214c85cadaa6ffa6b61986cdbe3c99a9b8fba5d792ebc841435497b3fb"
+  "portable_sha256": "069d8ea8b54101b949cb763ea921f1940d4dd2c058b453e85a035f7a818941c4"
 }
