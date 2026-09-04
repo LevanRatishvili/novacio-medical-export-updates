@@ -1,17 +1,21 @@
 {
-  "latest_version": "0.5.48",
+  "latest_version": "0.5.49",
   "release_date": "2026-09-04",
   "min_supported_windows": "10",
-  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.48/NovacioMedicalExportSetup.exe",
-  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.48/MedicalPatientExport_Portable.zip",
-  "sha256": "00c78a044b6d274affe4cab48db9432357006628a9ab14bf6c454ad4d04aab73",
-  "installer_sha256": "00c78a044b6d274affe4cab48db9432357006628a9ab14bf6c454ad4d04aab73",
-  "installer_size": 314795503,
-  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.48/NovacioMedicalExportSetup.exe",
-  "fallback_installer_sha256": "00c78a044b6d274affe4cab48db9432357006628a9ab14bf6c454ad4d04aab73",
+  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.49/NovacioMedicalExportSetup.exe",
+  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.49/MedicalPatientExport_Portable.zip",
+  "sha256": "a7cb316b34cc405e23e91ec630f951da39cc92247c86de3fd96e3a99508c04ac",
+  "installer_sha256": "a7cb316b34cc405e23e91ec630f951da39cc92247c86de3fd96e3a99508c04ac",
+  "installer_size": 337289077,
+  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.49/NovacioMedicalExportSetup.exe",
+  "fallback_installer_sha256": "a7cb316b34cc405e23e91ec630f951da39cc92247c86de3fd96e3a99508c04ac",
   "required": false,
   "notes": [
-    "შარდის ანალიზის PDF/Excel საბოლოო განლაგების გასწორება."
+    "შარდის ანალიზის შედეგების Gmail API/OAuth-ით უსაფრთხო გაგზავნის ინფრასტრუქტურა დაემატა.",
+    "პაციენტი, Analysis ID, PDF და მიმღები უსაფრთხოდ არის ერთმანეთთან მიბმული.",
+    "დაემატა Google Desktop OAuth კონფიგურაციის დამატება და Gmail ანგარიშის დაკავშირების ფანჯარა.",
+    "დაემატა მომზადებული შედეგების რიგი, ხელახალი გაგზავნისა და აუდიტის მხარდაჭერა და სატესტო წერილის workflow.",
+    "Gmail-ით გაგზავნა მიუწვდომელია, სანამ კლინიკა არ დაამატებს Google Desktop OAuth კონფიგურაციას და არ დააკავშირებს Gmail ანგარიშს; რეალური Gmail მიწოდება ჯერ არ არის დადასტურებული."
   ],
-  "portable_sha256": "b73b497284c08f923f65f88067567041d6ec2e49b84e01d52140fde5480e04f4"
+  "portable_sha256": "b91a04214c85cadaa6ffa6b61986cdbe3c99a9b8fba5d792ebc841435497b3fb"
 }
