@@ -1,20 +1,17 @@
 {
-  "latest_version": "0.5.51",
-  "release_date": "2026-09-04",
+  "latest_version": "0.5.52",
+  "release_date": "2026-09-06",
   "min_supported_windows": "10",
-  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.51/NovacioMedicalExportSetup.exe",
-  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.51/MedicalPatientExport_Portable.zip",
-  "sha256": "ddd0058e92bab9edb5dced5c2459b705df4fe23d7aa85b4d3a833de062951717",
-  "installer_sha256": "ddd0058e92bab9edb5dced5c2459b705df4fe23d7aa85b4d3a833de062951717",
-  "installer_size": 337223729,
-  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.51/NovacioMedicalExportSetup.exe",
-  "fallback_installer_sha256": "ddd0058e92bab9edb5dced5c2459b705df4fe23d7aa85b4d3a833de062951717",
+  "installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.52/NovacioMedicalExportSetup.exe",
+  "portable_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.52/MedicalPatientExport_Portable.zip",
+  "sha256": "b96c38a09dccc1ba49320c70742565b0d368d726500da03ae1e9cba5e0147750",
+  "installer_sha256": "b96c38a09dccc1ba49320c70742565b0d368d726500da03ae1e9cba5e0147750",
+  "installer_size": 337226098,
+  "fallback_installer_url": "https://github.com/LevanRatishvili/novacio-medical-export-updates/releases/download/v0.5.52/NovacioMedicalExportSetup.exe",
+  "fallback_installer_sha256": "b96c38a09dccc1ba49320c70742565b0d368d726500da03ae1e9cba5e0147750",
   "required": false,
   "notes": [
-    "შარდის ანალიზის პასუხების გასაგზავნად Gmail OAuth კავშირი.",
-    "PDF-ის უსაფრთხო გაგზავნა პაციენტთან და Analysis ID-სთან სავალდებულო მიბმით.",
-    "რეალური Gmail OAuth და წერილის მიწოდება წარმატებით შემოწმდა.",
-    "Windows loopback callback-ის თავსებადობის გამოსწორება."
+    "შარდის ანალიზის Excel/PDF ბეჭდვის მასშტაბისა და A4 გვერდის შევსების გაუმჯობესება."
   ],
-  "portable_sha256": "c559c308007dc8757893990bd8237d8fb80c192c90a6ce8103071508be9f6bf4"
+  "portable_sha256": "1b969283078a4036e911174e0702d7ac30455db6848d8fd04b59d7f91f3ab8bf"
 }
